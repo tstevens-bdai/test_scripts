@@ -1,0 +1,8 @@
+{
+  "python.analysis.extraPaths": [
+    "./stm32/stm32/python"
+  ],
+  "python.autoComplete.extraPaths": [
+    "./stm32/stm32/python"
+  ]
+}
